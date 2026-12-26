@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>body{margin:0}</style>
+</head>
+<body>
+<title>Abhinay Samala</title>
+<meta name="claude:search" content="Personal portfolio of Abhinay Samala, an aspiring AI and machine learning developer. Shows education, skills, two computer vision projects, certifications and a LinkedIn link, with a hand-tracking illustration.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* layout: hero with hand-landmark drawing, then stacked sections */
+:root{--bg:#f4f6fc;--card:#fff;--fg:#151a33;--mute:#545b7a;--line:#dbe0f0;--accent:#4a3fd6;--hot:#d92d7a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1124;--card:#171b35;--fg:#eef0ff;--mute:#a7adcc;--line:#2b3157;--accent:#9d94ff;--hot:#ff6fae;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1124;--card:#171b35;--fg:#eef0ff;--mute:#a7adcc;--line:#2b3157;--accent:#9d94ff;--hot:#ff6fae;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 Inter,system-ui,sans-serif}
+main{max-width:820px;margin:0 auto;padding-block:32px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.4rem,9vw,4rem)}
+h2{font-size:1.5rem;margin-bottom:14px}
+h3{font-size:1.1rem}
+p{margin:10px 0 0}
+section{margin-top:48px}
+.hero{display:flex;flex-wrap:wrap;gap:24px;align-items:center}
+.hero>div{flex:1 1 320px;min-width:0}
+.role{color:var(--accent);font-weight:600;font-size:1.1rem}
+.hero svg{flex:0 1 220px;margin:0 auto;max-width:100%;height:auto}
+.bone{stroke:var(--accent);stroke-width:3;fill:none;stroke-linecap:round}
+.pt{fill:var(--fg)}
+.tip{fill:var(--hot)}
+.ring{fill:none;stroke:var(--hot);stroke-width:2;transform-origin:120px 30px;animation:p 1.8s ease-out infinite}
+@keyframes p{from{transform:scale(.6);opacity:1}to{transform:scale(2);opacity:0}}
+@media (prefers-reduced-motion:reduce){.ring{animation:none}}
+a{color:var(--accent);overflow-wrap:anywhere}
+a:focus-visible{outline:2px solid var(--hot);outline-offset:3px}
+.btn{display:inline-block;margin-top:18px;background:var(--accent);color:var(--bg);padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+ul{margin:10px 0 0;padding-left:20px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0}
+.chips li{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;font-weight:500}
+.chips span,.mute{color:var(--mute);font-weight:400}
+</style>
+<main>
+<header class="hero">
+<div>
+<h1>Abhinay Samala</h1>
+<p class="role">Aspiring AI &amp; Machine Learning Developer</p>
+<p>I am a third-year B.Tech Computer Science student specializing in AI and Machine Learning. I am passionate about programming, artificial intelligence and building innovative technology solutions.</p>
+<a class="btn" href="#projects">See my projects</a>
+</div>
+<svg viewBox="0 0 220 260" role="img" aria-label="Hand-tracking points, with the index fingertip highlighted as a cursor">
+<path class="bone" d="M105 235L65 205 42 175 30 150 20 128M105 235L90 145 105 100 113 65 120 30M90 145L122 145 135 115 130 140 124 158M122 145L150 155 160 130 152 153 145 170M105 235L172 172 182 150 174 170 166 186M150 155L172 172"/>
+<g class="pt"><circle cx="105" cy="235" r="6"/><circle cx="65" cy="205" r="5"/><circle cx="42" cy="175" r="5"/><circle cx="30" cy="150" r="5"/><circle cx="20" cy="128" r="5"/><circle cx="90" cy="145" r="5"/><circle cx="105" cy="100" r="5"/><circle cx="113" cy="65" r="5"/><circle cx="122" cy="145" r="5"/><circle cx="135" cy="115" r="5"/><circle cx="130" cy="140" r="5"/><circle cx="124" cy="158" r="5"/><circle cx="150" cy="155" r="5"/><circle cx="160" cy="130" r="5"/><circle cx="152" cy="153" r="5"/><circle cx="145" cy="170" r="5"/><circle cx="172" cy="172" r="5"/><circle cx="182" cy="150" r="5"/><circle cx="174" cy="170" r="5"/><circle cx="166" cy="186" r="5"/></g>
+<circle class="ring" cx="120" cy="30" r="12"/><circle class="tip" cx="120" cy="30" r="8"/>
+</svg>
+</header>
+
+<section><h2>About me</h2>
+<p>I am an enthusiastic computer science student interested in Python programming, Artificial Intelligence and Machine Learning. My goal is to become a skilled AI/ML developer by building real-world projects and learning new technologies. I enjoy exploring new tools, solving problems and improving my programming knowledge.</p></section>
+
+<section id="projects"><h2>Projects</h2>
+<div class="grid">
+<article class="card"><h3>Virtual mouse using hand gestures</h3><ul><li>Developed a virtual mouse using Python and computer vision.</li><li>Used OpenCV and MediaPipe for hand tracking.</li><li>Implemented hand gestures to control mouse movements.</li></ul></article>
+<article class="card"><h3>Low-light image enhancement using deep learning</h3><ul><li>Academic project on improving the quality of low-light images.</li><li>Explored image processing and deep learning techniques.</li><li>Used Python and OpenCV for image processing.</li></ul></article>
+</div></section>
+
+<section><h2>Skills</h2>
+<ul class="chips"><li>Python</li><li>Java</li><li>SQL</li><li>OpenCV</li><li>Artificial Intelligence <span>· Fundamentals</span></li><li>Machine Learning <span>· Beginner</span></li><li>Git and GitHub <span>· Learning</span></li></ul></section>
+
+<section><h2>Education</h2>
+<div class="card"><h3>B.Tech, Computer Science and Engineering (AI &amp; ML)</h3>
+<p>Sir Padampat Singhania University</p>
+<p class="mute">Third year · Expected graduation 2028 · Current CGPA 7.0</p></div></section>
+
+<section><h2>Certifications</h2><ul><li>NPTEL Certificate</li><li>Excellence Certificate</li></ul></section>
+
+<section><h2>Career objective</h2>
+<p>To gain practical experience in Artificial Intelligence and Machine Learning, improve my technical knowledge and contribute to innovative projects through internships and professional opportunities.</p></section>
+
+<section><h2>Connect with me</h2>
+<p>I am open to internships, learning experiences and collaboration on technology projects.</p>
+<p>LinkedIn: <a href="https://www.linkedin.com/in/samala-abhinay-a5009a356">linkedin.com/in/samala-abhinay-a5009a356</a></p>
+<p class="mute">India</p></section>
+</main>
+
+</body>
+</html>
